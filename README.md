@@ -1,4 +1,4 @@
-# llm_agents_md
+# agent-rules
 
 一套面向软件工程与技术决策场景的全局 [`AGENTS.md`](./AGENTS.md) 工作规范及配套 [`skills/`](./skills/)，用于约束 AI Coding Agent（如 Codex、Claude Code、Gemini CLI、Antigravity、Cursor 等）在日常协作中的表达方式、改动边界、验证纪律与安全红线。
 
@@ -34,7 +34,7 @@
 直接克隆本仓库，并将 `AGENTS.md` 复制或软链接为对应 AI 工具的全局指令文件（若存在项目级 `AGENTS.md` / `GEMINI.md`，项目级规则优先）：
 
 ```bash
-git clone https://github.com/xilou31/llm_agents_md.git
+git clone https://github.com/xilou31/agent-rules.git
 ```
 
 常见配置方式（按实际使用的工具任选其一）：
