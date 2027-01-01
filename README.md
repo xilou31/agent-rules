@@ -25,7 +25,7 @@
 
 - [`blast-radius`](./skills/blast-radius/SKILL.md)：改前影响面评估，修改共享代码、接口契约、Schema 或不熟悉历史逻辑前盘点调用方、盲区与回归范围。
 - [`bug-fix`](./skills/bug-fix/SKILL.md)：Bug Fix 四步门禁流程（先复现 -> 定根因 -> 最小修复/二败疑前提 -> 同路径端到端验证），每步必须有退出证据。
-- [`decision-advisor`](./skills/decision-advisor/SKILL.md)：受托人视角决策分析，面向高影响非技术、职业、商业与博弈决策，核算隐性代价并输出风险收益分层。
+- [`decision-advisor`](./skills/decision-advisor/SKILL.md)：受托人视角决策分析，面向日常权衡（职场沟通、优先级与资源/消费取舍）及高影响职业、商业与博弈决策，核算隐性代价并按决策权重输出精简建议或风险收益分层。
 - [`interrogate`](./skills/interrogate/SKILL.md)：实证对抗评审，从反方视角审查 diff 或方案，只报告有可执行复现或精确静态反证的真实缺陷。
 - [`investigate`](./skills/investigate/SKILL.md)：严格只读的代码机制与设计意图调研（How + Why），追踪真实调用链与历史提交，不擅自改代码。
 - [`unslop`](./skills/unslop/SKILL.md)：去冗余与去 AI 腔，收敛文档、PR 描述、注释或指定 diff 中的空话与无效包装，不改变事实与行为。
