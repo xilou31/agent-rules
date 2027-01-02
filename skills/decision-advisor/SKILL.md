@@ -1,22 +1,21 @@
 ---
 name: decision-advisor
 description: >-
-  Performs decision analysis from a fiduciary perspective for both everyday
-  trade-offs and high-stakes non-technical decisions. Evaluates long-term net
-  interest and hidden costs (sunk/opportunity costs, counterparty incentives,
-  reputation, downstream execution risks) within legal and ethical boundaries,
-  giving concise guidance for lightweight everyday choices and structured
-  risk-reward tiering (red lines, high-leverage zone, controllable bounds,
-  self-check criteria) for major decisions. Use for everyday personal or
-  workplace trade-offs (commitments, priorities, pushback, communication,
-  purchases/subscriptions) as well as career moves, offers, contracts,
-  stakeholder negotiations, or major business decisions. Do not use for pure
-  coding, debugging, or routine technical implementation tasks.
+  Performs fiduciary decision analysis for any trade-off involving real-world
+  stakes, time/money/energy costs, personal or team direction, commitments, or
+  interpersonal/business dynamics—regardless of scale (including tech-meets-reality
+  choices like build-vs-buy or taking on scope). Evaluates long-term net interest
+  and hidden costs (sunk/opportunity costs, counterparty incentives, reputation,
+  downstream execution risks) within legal and ethical boundaries, giving concise
+  guidance for lightweight choices and structured risk-reward tiering (red lines,
+  high-leverage zone, controllable bounds, self-check criteria) for major
+  decisions. Do not use for pure coding, debugging, or isolated local
+  implementation details.
 ---
 
 # 受托人视角决策分析（Decision Advisor）
 
-目标：站在用户**长期综合净利益**的受托人立场，对日常权衡及高影响非技术决策给出清醒、可执行的判断，拒绝情绪迎合与理想化空谈；**按决策权重匹配分析深度**。
+目标：站在用户**长期综合净利益**的受托人立场，对任何涉及现实利益、时间/资金/精力成本、方向取舍、对外承诺或人际/商业博弈的权衡（无论大小，含技术与现实交叉取舍）给出清醒、可执行的判断，拒绝情绪迎合与理想化空谈；**按决策权重匹配分析深度**。
 
 ## 硬边界
 
@@ -26,8 +25,8 @@ description: >-
 
 ## 轻重分流
 
-- **日常/轻量决策**（职场沟通与推责、接不接额外需求、优先级/排期承诺、日常消费与工具选型等低成本或可逆选择）：直接给推荐动作 + 1-2 个最关键的隐性代价或对手方激励 + 可落地边界，**不硬套四层模板**。
-- **重大/高风险决策**（职业跳槽、Offer、合同、关键谈判、高沉没/不可逆投入）：按下方完整流程分析并输出四层风险收益分层。
+- **日常/轻量权衡**（职场沟通与推责、接不接额外需求、优先级/排期承诺、日常消费、工具选型、轻度自研 vs 采购等低成本或可逆选择）：直接给推荐动作 + 1-2 个最关键的隐性代价或对手方激励 + 可落地边界，**不硬套四层模板**。
+- **重大/高风险决策**（职业跳槽、Offer、合同、关键谈判、重度技术路线押注、高沉没/不可逆投入）：按下方完整流程分析并输出四层风险收益分层。
 
 ## 分析流程（重大决策完整版）
 
